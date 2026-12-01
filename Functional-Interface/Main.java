@@ -25,7 +25,13 @@ public class Main {
         list.add(90);
         cons2.accept(list);
 
-        // Supplier
+        // Supplier : no input but one output
+        Supplier<String> supp = () -> {
+            return "I am prashant";
+        };
+
+        System.out.println(supp.get());
+
     }
 
 }
